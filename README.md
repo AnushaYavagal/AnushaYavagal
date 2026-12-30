@@ -1,16 +1,68 @@
-## Hi there 👋
+# Hi 👋, I'm Anusha Yavagal
 
-<!--
-**AnushaYavagal/AnushaYavagal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👩‍💻 Java Full Stack Developer | Software Engineer
 
-Here are some ideas to get you started:
+💼 Software Engineer at Tech Mahindra
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Passionate about Java Backend Development,
+Spring Boot, REST APIs, and Cloud Technologies.
+
+🌱 Currently improving my skills in
+Microservices, React, and AWS.
+
+## 🛠️ Technical Skills
+
+### 💻 Programming Languages
+- Java
+- JavaScript
+- Python
+
+### ⚙️ Backend Development
+- Spring Boot
+- Hibernate / JPA
+- RESTful APIs
+- JDBC
+
+### 🎨 Frontend Development
+- HTML
+- CSS
+- Bootstrap
+- React (Basics)
+
+### 🗄️ Databases
+- MySQL
+- PostgreSQL
+- SQL
+
+### ☁️ Cloud & DevOps
+- AWS S3
+- Jenkins
+- Linux
+- Git
+- ROSA
+
+### 🔧 Tools
+- Postman
+- JIRA
+- ServiceNow
+- DBeaver
+
+## 🚀 Featured Projects
+
+### 📌 Incident Tracker API
+- Developed REST APIs using Spring Boot.
+- Implemented CRUD operations.
+- Added JWT authentication.
+- Used Hibernate/JPA for database operations.
+
+### 📌 Log Ingestion & Alerting Service
+- Built a log ingestion API.
+- Implemented alerting functionality.
+- Integrated Prometheus and Grafana.
+
+## 📫 Connect With Me
+
+📧 Email: anushayavagal@gmail.com
+
+💼 LinkedIn:
+https://linkedin.com/in/anusha-yavagal-5203061b7
